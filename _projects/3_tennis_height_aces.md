@@ -1,5 +1,5 @@
 ---
-name: Taller Players Tend to Hit More Aces, does it help with winning?
+name: Taller Players Tend to Hit More Aces, but Does It Help with Winning?
 tools: [Python, Altair, vega-lite]
 image: assets/pngs/tennis_height_aces.png
 description: How height, court surface and aces play out in men's pro tennis from 2021 to 2025.
@@ -18,7 +18,7 @@ vegachart { display: block !important; text-align: center; }
 #vg-tooltip-element table tr td.value { color: #ffffff !important; }
 </style>
 
-# Taller Players Tend to Hit More Aces, does it help with winning?
+# Taller Players Tend to Hit More Aces, but Does It Help with Winning?
 
 **By Sujit Vellanki**
 
