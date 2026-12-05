@@ -1,5 +1,5 @@
 ---
-name: Taller Players Tend to Hit More Aces, but does it really help them win more?
+name: Taller Players Tend to Hit More Aces, does it help with winning?
 tools: [Python, Altair, vega-lite]
 image: assets/pngs/tennis_height_aces.png
 description: How height, court surface and aces play out in men's pro tennis from 2021 to 2025.
@@ -11,13 +11,14 @@ custom_js:
 ---
 
 <style>
+vegachart { display: block !important; text-align: center; }
 #vg-tooltip-element { background: #26292b !important; color: #e8e8e8 !important; border: 1px solid #45494c !important; }
 #vg-tooltip-element table tr { background: transparent !important; }
 #vg-tooltip-element table tr td.key { color: #a8adb0 !important; }
 #vg-tooltip-element table tr td.value { color: #ffffff !important; }
 </style>
 
-# Taller Players Tend to Hit More Aces, but does it really help them win more?
+# Taller Players Tend to Hit More Aces, does it help with winning?
 
 **By Sujit Vellanki**
 
@@ -53,7 +54,9 @@ Clay is a much softer and slower surface. The ball slows down and bounces higher
 
 ## Does it make a difference?
 
-Being tall really does help your serve. Taller players hit more aces on every court and on both tours. But aces are only one part of the game. The court can take away a big serve, and a lot of shorter players win by just being better at everything else. So next time someone says a tall player has an unfair advantage, the real answer is yes on his serve, but not always on the scoreboard.
+Being tall really does help your serve. Taller players hit more aces on every court and on both tours. But aces are only one part of the game (I will say they are one of the most important parts of tennis). The court can take away a big serve, and a lot of shorter players win by just being better at everything else. So whenever someone says that a tall player has an unfair advantage it is only partially true.
+
+As someone who has played tennis my entire life, the data does back up the assumptions I have had about taller players. Being tall helps with aces and with the overall construction of a tennis point, but being too tall can lead to negatives in other areas. Taller players tend to be slower getting to short balls, have worse groundstrokes (I think this is partly because of where you have to hit a tennis ball in proportion to your body, which can cause more issues for taller players) and are worse at the net (not overheads though, because that is almost like hitting a serve in the middle of the point). Being a well rounded player matters way more at the higher levels of tennis than being super tall and getting a lot of aces. Being tall definitely helps at pretty much every level of tennis, but the advantage gets smaller towards the top level. Tall players will always have an advantage on their own serve.
 
 ## Sources and notes
 
